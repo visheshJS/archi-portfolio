@@ -43,8 +43,7 @@ export const site = {
   },
   linkedin: {
     label: 'Aayesha Kohli',
-    // Not provided in the PDF. Add the profile URL here to make the link live.
-    url: null as string | null,
+    url: 'https://www.linkedin.com/in/aayesha-kohli-b0897b2bb/',
   },
   magazineUrl: 'https://heyzine.com/flip-book/909eeb3ac8.html',
   portfolioPdf: '/documents/portfolio.pdf',
